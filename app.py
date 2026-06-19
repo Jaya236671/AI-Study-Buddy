@@ -2,7 +2,7 @@ import streamlit as st
 import google.generativeai as genai
 
 # API Key
-genai.configure(api_key="AQ.Ab8RN6JhlsQJGunYGhGUwORC91xSL6_dVjoAtfOF8VzC1WEoIw")
+genai.configure(api_key="YOUR_API_KEY")
 
 # Gemini Model
 model = genai.GenerativeModel("gemini-2.5-flash")
